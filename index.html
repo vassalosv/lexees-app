@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lexees.ai</title>
+    <link rel="icon" type="image/svg+xml" href="/logo.svg" />
+    <script>
+      // Apply the saved theme before first paint (see src/hooks/useTheme.js).
+      try {
+        var t = localStorage.getItem("lexees-theme");
+        if (t === "system") t = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+      } catch (e) {}
+    </script>
+    <style>
+      html, body { background: #0a0a0c; margin: 0; }
+      html[data-theme="light"], html[data-theme="light"] body { background: #f5f6f8; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

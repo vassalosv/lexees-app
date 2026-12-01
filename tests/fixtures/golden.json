@@ -1,0 +1,285 @@
+{
+  "migrateSummary:new": {
+    "title": "Σύσκεψη <Q3> & planning",
+    "summary": "We discussed the roadmap & \"budget\".\nΕπίσης συζητήθηκε το Q3.",
+    "speakers": [
+      {
+        "speaker": "SPEAKER_00",
+        "contribution": "Led the discussion."
+      }
+    ],
+    "key_points": [
+      {
+        "text": "Roadmap approved",
+        "quote": "roadmap is approved"
+      },
+      "Plain string point",
+      {
+        "text": "Μεταφορά στο cloud",
+        "quote": "μεταφορά στο cloud"
+      }
+    ],
+    "issues": [
+      {
+        "text": "Budget unclear",
+        "status": "unresolved",
+        "quote": "budget unclear"
+      },
+      {
+        "text": "Hiring done",
+        "status": "resolved"
+      },
+      {
+        "text": "No status issue"
+      }
+    ],
+    "decisions": [
+      {
+        "text": "Ship in May",
+        "speaker": "SPEAKER_01"
+      },
+      "Use Postgres"
+    ],
+    "next_steps": [
+      {
+        "text": "Write spec",
+        "speaker": "SPEAKER_00"
+      },
+      "Book room"
+    ]
+  },
+  "markdown:new:diar": "# Σύσκεψη <Q3> & planning\n\n> Duration: 62:05 · Mar 14, 2025, 10:30 AM\n\n## Summary\n\nWe discussed the roadmap & \"budget\".\nΕπίσης συζητήθηκε το Q3.\n\n## Key Points\n\n1. Roadmap approved\n2. Plain string point\n3. Μεταφορά στο cloud\n\n## Issues\n\n- 🔴 **UNRESOLVED** — Budget unclear\n- ✅ **RESOLVED** — Hiring done\n- 🔴 **UNRESOLVED** — No status issue\n\n## Decisions\n\n1. Ship in May\n2. Use Postgres\n\n## Next Steps\n\n- [ ] Write spec\n- [ ] Book room\n\n---\n\n## Full Transcript\n\n**SPEAKER_00:** Hello everyone, welcome.\n**SPEAKER_01:** Thanks, let's start with the \"budget\". Καλημέρα σε όλους, ξεκινάμε;\n**SPEAKER_00:** Line,with\nnewline\n**SPEAKER_00:** no end no speaker\n",
+  "docx:new:diar": "<html xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" xmlns=\"http://www.w3.org/TR/REC-html40\">\n<head><meta charset=\"utf-8\"><style>\n  @page { size: A4; margin: 2.5cm; }\n  body { font-family: Calibri, Arial, sans-serif; font-size: 11pt; color: #1a1a1a; line-height: 1.6; }\n  h1 { font-size: 22pt; color: #c0501d; margin-bottom: 4pt; border-bottom: 2px solid #c0501d; padding-bottom: 6pt; }\n  h2 { font-size: 14pt; color: #2e75b6; margin-top: 18pt; margin-bottom: 8pt; }\n  .meta { color: #666; font-size: 10pt; margin-bottom: 16pt; }\n  .summary-box { background: #f5f5f5; border-left: 4px solid #c0501d; padding: 10pt 14pt; margin-bottom: 14pt; }\n  ul, ol { margin-left: 10pt; } li { margin-bottom: 4pt; }\n  .issue-resolved   { color: #2e7d32; } .issue-resolved::before   { content: \"\\2705  RESOLVED — \"; font-weight: bold; }\n  .issue-unresolved { color: #c62828; } .issue-unresolved::before { content: \"\\1F534  UNRESOLVED — \"; font-weight: bold; }\n  .next-step { color: #c0501d; }\n  .transcript { background: #fafafa; border: 1px solid #e0e0e0; padding: 12pt; font-size: 10pt; color: #444; white-space: pre-wrap; word-wrap: break-word; margin-top: 12pt; }\n  .speaker { font-weight: 700; color: #2e75b6; }\n  hr { border: none; border-top: 1px solid #ddd; margin: 18pt 0; }\n</style></head><body><h1>Σύσκεψη &lt;Q3&gt; &amp; planning</h1><p class=\"meta\">Duration: 62:05 &middot; Mar 14, 2025, 10:30 AM</p><div class=\"summary-box\">We discussed the roadmap &amp; \"budget\".<br>Επίσης συζητήθηκε το Q3.</div><h2>Key Points</h2><ol><li>Roadmap approved</li><li>Plain string point</li><li>Μεταφορά στο cloud</li></ol><h2>Issues</h2><ul><li class=\"issue-unresolved\">Budget unclear</li><li class=\"issue-resolved\">Hiring done</li><li class=\"issue-unresolved\">No status issue</li></ul><h2>Decisions</h2><ol><li>Ship in May</li><li>Use Postgres</li></ol><h2>Next Steps</h2><ul><li class=\"next-step\">&#9744; Write spec</li><li class=\"next-step\">&#9744; Book room</li></ul><hr/><h2>Full Transcript</h2><div class=\"transcript\"><span class=\"speaker\">SPEAKER_00:</span> Hello everyone, welcome. <br/><br/><span class=\"speaker\">SPEAKER_01:</span> Thanks, let's start with the \"budget\". Καλημέρα σε όλους, ξεκινάμε; <br/><br/><span class=\"speaker\">SPEAKER_00:</span> Line,with\nnewline no end no speaker </div></body></html>",
+  "markdown:new:plain": "# Σύσκεψη <Q3> & planning\n\n> Duration: 62:05 · Mar 14, 2025, 10:30 AM\n\n## Summary\n\nWe discussed the roadmap & \"budget\".\nΕπίσης συζητήθηκε το Q3.\n\n## Key Points\n\n1. Roadmap approved\n2. Plain string point\n3. Μεταφορά στο cloud\n\n## Issues\n\n- 🔴 **UNRESOLVED** — Budget unclear\n- ✅ **RESOLVED** — Hiring done\n- 🔴 **UNRESOLVED** — No status issue\n\n## Decisions\n\n1. Ship in May\n2. Use Postgres\n\n## Next Steps\n\n- [ ] Write spec\n- [ ] Book room\n\n---\n\n## Full Transcript\n\n**SPEAKER_00:** one two\n",
+  "docx:new:plain": "<html xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" xmlns=\"http://www.w3.org/TR/REC-html40\">\n<head><meta charset=\"utf-8\"><style>\n  @page { size: A4; margin: 2.5cm; }\n  body { font-family: Calibri, Arial, sans-serif; font-size: 11pt; color: #1a1a1a; line-height: 1.6; }\n  h1 { font-size: 22pt; color: #c0501d; margin-bottom: 4pt; border-bottom: 2px solid #c0501d; padding-bottom: 6pt; }\n  h2 { font-size: 14pt; color: #2e75b6; margin-top: 18pt; margin-bottom: 8pt; }\n  .meta { color: #666; font-size: 10pt; margin-bottom: 16pt; }\n  .summary-box { background: #f5f5f5; border-left: 4px solid #c0501d; padding: 10pt 14pt; margin-bottom: 14pt; }\n  ul, ol { margin-left: 10pt; } li { margin-bottom: 4pt; }\n  .issue-resolved   { color: #2e7d32; } .issue-resolved::before   { content: \"\\2705  RESOLVED — \"; font-weight: bold; }\n  .issue-unresolved { color: #c62828; } .issue-unresolved::before { content: \"\\1F534  UNRESOLVED — \"; font-weight: bold; }\n  .next-step { color: #c0501d; }\n  .transcript { background: #fafafa; border: 1px solid #e0e0e0; padding: 12pt; font-size: 10pt; color: #444; white-space: pre-wrap; word-wrap: break-word; margin-top: 12pt; }\n  .speaker { font-weight: 700; color: #2e75b6; }\n  hr { border: none; border-top: 1px solid #ddd; margin: 18pt 0; }\n</style></head><body><h1>Σύσκεψη &lt;Q3&gt; &amp; planning</h1><p class=\"meta\">Duration: 62:05 &middot; Mar 14, 2025, 10:30 AM</p><div class=\"summary-box\">We discussed the roadmap &amp; \"budget\".<br>Επίσης συζητήθηκε το Q3.</div><h2>Key Points</h2><ol><li>Roadmap approved</li><li>Plain string point</li><li>Μεταφορά στο cloud</li></ol><h2>Issues</h2><ul><li class=\"issue-unresolved\">Budget unclear</li><li class=\"issue-resolved\">Hiring done</li><li class=\"issue-unresolved\">No status issue</li></ul><h2>Decisions</h2><ol><li>Ship in May</li><li>Use Postgres</li></ol><h2>Next Steps</h2><ul><li class=\"next-step\">&#9744; Write spec</li><li class=\"next-step\">&#9744; Book room</li></ul><hr/><h2>Full Transcript</h2><div class=\"transcript\">one two </div></body></html>",
+  "markdown:new:none": "# Σύσκεψη <Q3> & planning\n\n> Duration: 62:05 · Mar 14, 2025, 10:30 AM\n\n## Summary\n\nWe discussed the roadmap & \"budget\".\nΕπίσης συζητήθηκε το Q3.\n\n## Key Points\n\n1. Roadmap approved\n2. Plain string point\n3. Μεταφορά στο cloud\n\n## Issues\n\n- 🔴 **UNRESOLVED** — Budget unclear\n- ✅ **RESOLVED** — Hiring done\n- 🔴 **UNRESOLVED** — No status issue\n\n## Decisions\n\n1. Ship in May\n2. Use Postgres\n\n## Next Steps\n\n- [ ] Write spec\n- [ ] Book room\n\n---\n\n## Full Transcript\n\nHello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.\n",
+  "docx:new:none": "<html xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" xmlns=\"http://www.w3.org/TR/REC-html40\">\n<head><meta charset=\"utf-8\"><style>\n  @page { size: A4; margin: 2.5cm; }\n  body { font-family: Calibri, Arial, sans-serif; font-size: 11pt; color: #1a1a1a; line-height: 1.6; }\n  h1 { font-size: 22pt; color: #c0501d; margin-bottom: 4pt; border-bottom: 2px solid #c0501d; padding-bottom: 6pt; }\n  h2 { font-size: 14pt; color: #2e75b6; margin-top: 18pt; margin-bottom: 8pt; }\n  .meta { color: #666; font-size: 10pt; margin-bottom: 16pt; }\n  .summary-box { background: #f5f5f5; border-left: 4px solid #c0501d; padding: 10pt 14pt; margin-bottom: 14pt; }\n  ul, ol { margin-left: 10pt; } li { margin-bottom: 4pt; }\n  .issue-resolved   { color: #2e7d32; } .issue-resolved::before   { content: \"\\2705  RESOLVED — \"; font-weight: bold; }\n  .issue-unresolved { color: #c62828; } .issue-unresolved::before { content: \"\\1F534  UNRESOLVED — \"; font-weight: bold; }\n  .next-step { color: #c0501d; }\n  .transcript { background: #fafafa; border: 1px solid #e0e0e0; padding: 12pt; font-size: 10pt; color: #444; white-space: pre-wrap; word-wrap: break-word; margin-top: 12pt; }\n  .speaker { font-weight: 700; color: #2e75b6; }\n  hr { border: none; border-top: 1px solid #ddd; margin: 18pt 0; }\n</style></head><body><h1>Σύσκεψη &lt;Q3&gt; &amp; planning</h1><p class=\"meta\">Duration: 62:05 &middot; Mar 14, 2025, 10:30 AM</p><div class=\"summary-box\">We discussed the roadmap &amp; \"budget\".<br>Επίσης συζητήθηκε το Q3.</div><h2>Key Points</h2><ol><li>Roadmap approved</li><li>Plain string point</li><li>Μεταφορά στο cloud</li></ol><h2>Issues</h2><ul><li class=\"issue-unresolved\">Budget unclear</li><li class=\"issue-resolved\">Hiring done</li><li class=\"issue-unresolved\">No status issue</li></ul><h2>Decisions</h2><ol><li>Ship in May</li><li>Use Postgres</li></ol><h2>Next Steps</h2><ul><li class=\"next-step\">&#9744; Write spec</li><li class=\"next-step\">&#9744; Book room</li></ul><hr/><h2>Full Transcript</h2><div class=\"transcript\">Hello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.</div></body></html>",
+  "markdown:new:empty": "# Σύσκεψη <Q3> & planning\n\n> Duration: 62:05 · Mar 14, 2025, 10:30 AM\n\n## Summary\n\nWe discussed the roadmap & \"budget\".\nΕπίσης συζητήθηκε το Q3.\n\n## Key Points\n\n1. Roadmap approved\n2. Plain string point\n3. Μεταφορά στο cloud\n\n## Issues\n\n- 🔴 **UNRESOLVED** — Budget unclear\n- ✅ **RESOLVED** — Hiring done\n- 🔴 **UNRESOLVED** — No status issue\n\n## Decisions\n\n1. Ship in May\n2. Use Postgres\n\n## Next Steps\n\n- [ ] Write spec\n- [ ] Book room\n\n---\n\n## Full Transcript\n\nHello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.\n",
+  "docx:new:empty": "<html xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" xmlns=\"http://www.w3.org/TR/REC-html40\">\n<head><meta charset=\"utf-8\"><style>\n  @page { size: A4; margin: 2.5cm; }\n  body { font-family: Calibri, Arial, sans-serif; font-size: 11pt; color: #1a1a1a; line-height: 1.6; }\n  h1 { font-size: 22pt; color: #c0501d; margin-bottom: 4pt; border-bottom: 2px solid #c0501d; padding-bottom: 6pt; }\n  h2 { font-size: 14pt; color: #2e75b6; margin-top: 18pt; margin-bottom: 8pt; }\n  .meta { color: #666; font-size: 10pt; margin-bottom: 16pt; }\n  .summary-box { background: #f5f5f5; border-left: 4px solid #c0501d; padding: 10pt 14pt; margin-bottom: 14pt; }\n  ul, ol { margin-left: 10pt; } li { margin-bottom: 4pt; }\n  .issue-resolved   { color: #2e7d32; } .issue-resolved::before   { content: \"\\2705  RESOLVED — \"; font-weight: bold; }\n  .issue-unresolved { color: #c62828; } .issue-unresolved::before { content: \"\\1F534  UNRESOLVED — \"; font-weight: bold; }\n  .next-step { color: #c0501d; }\n  .transcript { background: #fafafa; border: 1px solid #e0e0e0; padding: 12pt; font-size: 10pt; color: #444; white-space: pre-wrap; word-wrap: break-word; margin-top: 12pt; }\n  .speaker { font-weight: 700; color: #2e75b6; }\n  hr { border: none; border-top: 1px solid #ddd; margin: 18pt 0; }\n</style></head><body><h1>Σύσκεψη &lt;Q3&gt; &amp; planning</h1><p class=\"meta\">Duration: 62:05 &middot; Mar 14, 2025, 10:30 AM</p><div class=\"summary-box\">We discussed the roadmap &amp; \"budget\".<br>Επίσης συζητήθηκε το Q3.</div><h2>Key Points</h2><ol><li>Roadmap approved</li><li>Plain string point</li><li>Μεταφορά στο cloud</li></ol><h2>Issues</h2><ul><li class=\"issue-unresolved\">Budget unclear</li><li class=\"issue-resolved\">Hiring done</li><li class=\"issue-unresolved\">No status issue</li></ul><h2>Decisions</h2><ol><li>Ship in May</li><li>Use Postgres</li></ol><h2>Next Steps</h2><ul><li class=\"next-step\">&#9744; Write spec</li><li class=\"next-step\">&#9744; Book room</li></ul><hr/><h2>Full Transcript</h2><div class=\"transcript\">Hello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.</div></body></html>",
+  "migrateSummary:old": {
+    "title": "Old format",
+    "summary": "legacy",
+    "key_points": [
+      "a"
+    ],
+    "action_items": [
+      "do X",
+      {
+        "text": "do Y"
+      }
+    ],
+    "follow_ups": [
+      "follow Z"
+    ],
+    "decisions": [],
+    "issues": [],
+    "next_steps": [
+      "do X",
+      {
+        "text": "do Y"
+      },
+      "follow Z"
+    ]
+  },
+  "markdown:old:diar": "# Old format\n\n> Duration: 62:05 · Mar 14, 2025, 10:30 AM\n\n## Summary\n\nlegacy\n\n## Key Points\n\n1. a\n\n## Next Steps\n\n- [ ] do X\n- [ ] do Y\n- [ ] follow Z\n\n---\n\n## Full Transcript\n\n**SPEAKER_00:** Hello everyone, welcome.\n**SPEAKER_01:** Thanks, let's start with the \"budget\". Καλημέρα σε όλους, ξεκινάμε;\n**SPEAKER_00:** Line,with\nnewline\n**SPEAKER_00:** no end no speaker\n",
+  "docx:old:diar": "<html xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" xmlns=\"http://www.w3.org/TR/REC-html40\">\n<head><meta charset=\"utf-8\"><style>\n  @page { size: A4; margin: 2.5cm; }\n  body { font-family: Calibri, Arial, sans-serif; font-size: 11pt; color: #1a1a1a; line-height: 1.6; }\n  h1 { font-size: 22pt; color: #c0501d; margin-bottom: 4pt; border-bottom: 2px solid #c0501d; padding-bottom: 6pt; }\n  h2 { font-size: 14pt; color: #2e75b6; margin-top: 18pt; margin-bottom: 8pt; }\n  .meta { color: #666; font-size: 10pt; margin-bottom: 16pt; }\n  .summary-box { background: #f5f5f5; border-left: 4px solid #c0501d; padding: 10pt 14pt; margin-bottom: 14pt; }\n  ul, ol { margin-left: 10pt; } li { margin-bottom: 4pt; }\n  .issue-resolved   { color: #2e7d32; } .issue-resolved::before   { content: \"\\2705  RESOLVED — \"; font-weight: bold; }\n  .issue-unresolved { color: #c62828; } .issue-unresolved::before { content: \"\\1F534  UNRESOLVED — \"; font-weight: bold; }\n  .next-step { color: #c0501d; }\n  .transcript { background: #fafafa; border: 1px solid #e0e0e0; padding: 12pt; font-size: 10pt; color: #444; white-space: pre-wrap; word-wrap: break-word; margin-top: 12pt; }\n  .speaker { font-weight: 700; color: #2e75b6; }\n  hr { border: none; border-top: 1px solid #ddd; margin: 18pt 0; }\n</style></head><body><h1>Old format</h1><p class=\"meta\">Duration: 62:05 &middot; Mar 14, 2025, 10:30 AM</p><div class=\"summary-box\">legacy</div><h2>Key Points</h2><ol><li>a</li></ol><h2>Next Steps</h2><ul><li class=\"next-step\">&#9744; do X</li><li class=\"next-step\">&#9744; do Y</li><li class=\"next-step\">&#9744; follow Z</li></ul><hr/><h2>Full Transcript</h2><div class=\"transcript\"><span class=\"speaker\">SPEAKER_00:</span> Hello everyone, welcome. <br/><br/><span class=\"speaker\">SPEAKER_01:</span> Thanks, let's start with the \"budget\". Καλημέρα σε όλους, ξεκινάμε; <br/><br/><span class=\"speaker\">SPEAKER_00:</span> Line,with\nnewline no end no speaker </div></body></html>",
+  "markdown:old:plain": "# Old format\n\n> Duration: 62:05 · Mar 14, 2025, 10:30 AM\n\n## Summary\n\nlegacy\n\n## Key Points\n\n1. a\n\n## Next Steps\n\n- [ ] do X\n- [ ] do Y\n- [ ] follow Z\n\n---\n\n## Full Transcript\n\n**SPEAKER_00:** one two\n",
+  "docx:old:plain": "<html xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" xmlns=\"http://www.w3.org/TR/REC-html40\">\n<head><meta charset=\"utf-8\"><style>\n  @page { size: A4; margin: 2.5cm; }\n  body { font-family: Calibri, Arial, sans-serif; font-size: 11pt; color: #1a1a1a; line-height: 1.6; }\n  h1 { font-size: 22pt; color: #c0501d; margin-bottom: 4pt; border-bottom: 2px solid #c0501d; padding-bottom: 6pt; }\n  h2 { font-size: 14pt; color: #2e75b6; margin-top: 18pt; margin-bottom: 8pt; }\n  .meta { color: #666; font-size: 10pt; margin-bottom: 16pt; }\n  .summary-box { background: #f5f5f5; border-left: 4px solid #c0501d; padding: 10pt 14pt; margin-bottom: 14pt; }\n  ul, ol { margin-left: 10pt; } li { margin-bottom: 4pt; }\n  .issue-resolved   { color: #2e7d32; } .issue-resolved::before   { content: \"\\2705  RESOLVED — \"; font-weight: bold; }\n  .issue-unresolved { color: #c62828; } .issue-unresolved::before { content: \"\\1F534  UNRESOLVED — \"; font-weight: bold; }\n  .next-step { color: #c0501d; }\n  .transcript { background: #fafafa; border: 1px solid #e0e0e0; padding: 12pt; font-size: 10pt; color: #444; white-space: pre-wrap; word-wrap: break-word; margin-top: 12pt; }\n  .speaker { font-weight: 700; color: #2e75b6; }\n  hr { border: none; border-top: 1px solid #ddd; margin: 18pt 0; }\n</style></head><body><h1>Old format</h1><p class=\"meta\">Duration: 62:05 &middot; Mar 14, 2025, 10:30 AM</p><div class=\"summary-box\">legacy</div><h2>Key Points</h2><ol><li>a</li></ol><h2>Next Steps</h2><ul><li class=\"next-step\">&#9744; do X</li><li class=\"next-step\">&#9744; do Y</li><li class=\"next-step\">&#9744; follow Z</li></ul><hr/><h2>Full Transcript</h2><div class=\"transcript\">one two </div></body></html>",
+  "markdown:old:none": "# Old format\n\n> Duration: 62:05 · Mar 14, 2025, 10:30 AM\n\n## Summary\n\nlegacy\n\n## Key Points\n\n1. a\n\n## Next Steps\n\n- [ ] do X\n- [ ] do Y\n- [ ] follow Z\n\n---\n\n## Full Transcript\n\nHello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.\n",
+  "docx:old:none": "<html xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" xmlns=\"http://www.w3.org/TR/REC-html40\">\n<head><meta charset=\"utf-8\"><style>\n  @page { size: A4; margin: 2.5cm; }\n  body { font-family: Calibri, Arial, sans-serif; font-size: 11pt; color: #1a1a1a; line-height: 1.6; }\n  h1 { font-size: 22pt; color: #c0501d; margin-bottom: 4pt; border-bottom: 2px solid #c0501d; padding-bottom: 6pt; }\n  h2 { font-size: 14pt; color: #2e75b6; margin-top: 18pt; margin-bottom: 8pt; }\n  .meta { color: #666; font-size: 10pt; margin-bottom: 16pt; }\n  .summary-box { background: #f5f5f5; border-left: 4px solid #c0501d; padding: 10pt 14pt; margin-bottom: 14pt; }\n  ul, ol { margin-left: 10pt; } li { margin-bottom: 4pt; }\n  .issue-resolved   { color: #2e7d32; } .issue-resolved::before   { content: \"\\2705  RESOLVED — \"; font-weight: bold; }\n  .issue-unresolved { color: #c62828; } .issue-unresolved::before { content: \"\\1F534  UNRESOLVED — \"; font-weight: bold; }\n  .next-step { color: #c0501d; }\n  .transcript { background: #fafafa; border: 1px solid #e0e0e0; padding: 12pt; font-size: 10pt; color: #444; white-space: pre-wrap; word-wrap: break-word; margin-top: 12pt; }\n  .speaker { font-weight: 700; color: #2e75b6; }\n  hr { border: none; border-top: 1px solid #ddd; margin: 18pt 0; }\n</style></head><body><h1>Old format</h1><p class=\"meta\">Duration: 62:05 &middot; Mar 14, 2025, 10:30 AM</p><div class=\"summary-box\">legacy</div><h2>Key Points</h2><ol><li>a</li></ol><h2>Next Steps</h2><ul><li class=\"next-step\">&#9744; do X</li><li class=\"next-step\">&#9744; do Y</li><li class=\"next-step\">&#9744; follow Z</li></ul><hr/><h2>Full Transcript</h2><div class=\"transcript\">Hello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.</div></body></html>",
+  "markdown:old:empty": "# Old format\n\n> Duration: 62:05 · Mar 14, 2025, 10:30 AM\n\n## Summary\n\nlegacy\n\n## Key Points\n\n1. a\n\n## Next Steps\n\n- [ ] do X\n- [ ] do Y\n- [ ] follow Z\n\n---\n\n## Full Transcript\n\nHello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.\n",
+  "docx:old:empty": "<html xmlns:o=\"urn:schemas-microsoft-com:office:office\" xmlns:w=\"urn:schemas-microsoft-com:office:word\" xmlns=\"http://www.w3.org/TR/REC-html40\">\n<head><meta charset=\"utf-8\"><style>\n  @page { size: A4; margin: 2.5cm; }\n  body { font-family: Calibri, Arial, sans-serif; font-size: 11pt; color: #1a1a1a; line-height: 1.6; }\n  h1 { font-size: 22pt; color: #c0501d; margin-bottom: 4pt; border-bottom: 2px solid #c0501d; padding-bottom: 6pt; }\n  h2 { font-size: 14pt; color: #2e75b6; margin-top: 18pt; margin-bottom: 8pt; }\n  .meta { color: #666; font-size: 10pt; margin-bottom: 16pt; }\n  .summary-box { background: #f5f5f5; border-left: 4px solid #c0501d; padding: 10pt 14pt; margin-bottom: 14pt; }\n  ul, ol { margin-left: 10pt; } li { margin-bottom: 4pt; }\n  .issue-resolved   { color: #2e7d32; } .issue-resolved::before   { content: \"\\2705  RESOLVED — \"; font-weight: bold; }\n  .issue-unresolved { color: #c62828; } .issue-unresolved::before { content: \"\\1F534  UNRESOLVED — \"; font-weight: bold; }\n  .next-step { color: #c0501d; }\n  .transcript { background: #fafafa; border: 1px solid #e0e0e0; padding: 12pt; font-size: 10pt; color: #444; white-space: pre-wrap; word-wrap: break-word; margin-top: 12pt; }\n  .speaker { font-weight: 700; color: #2e75b6; }\n  hr { border: none; border-top: 1px solid #ddd; margin: 18pt 0; }\n</style></head><body><h1>Old format</h1><p class=\"meta\">Duration: 62:05 &middot; Mar 14, 2025, 10:30 AM</p><div class=\"summary-box\">legacy</div><h2>Key Points</h2><ol><li>a</li></ol><h2>Next Steps</h2><ul><li class=\"next-step\">&#9744; do X</li><li class=\"next-step\">&#9744; do Y</li><li class=\"next-step\">&#9744; follow Z</li></ul><hr/><h2>Full Transcript</h2><div class=\"transcript\">Hello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.</div></body></html>",
+  "plain:diar": "**SPEAKER_00:** Hello everyone, welcome.\n**SPEAKER_01:** Thanks, let's start with the \"budget\". Καλημέρα σε όλους, ξεκινάμε;\n**SPEAKER_00:** Line,with\nnewline\n**SPEAKER_00:** no end no speaker",
+  "txt:diar": "\nSPEAKER_00:\n[00:00] Hello everyone, welcome.\n\nSPEAKER_01:\n[00:04] Thanks, let's start with the \"budget\".\n[00:09] Καλημέρα σε όλους, ξεκινάμε;\n\nSPEAKER_00:\n[62:05] Line,with\nnewline\n[62:11] no end no speaker\n",
+  "srt:diar": "1\n00:00:00,000 --> 00:00:04,200\nSPEAKER_00: Hello everyone, welcome.\n\n2\n00:00:04,200 --> 00:00:09,750\nSPEAKER_01: Thanks, let's start with the \"budget\".\n\n3\n00:00:09,750 --> 00:00:12,000\nSPEAKER_01: Καλημέρα σε όλους, ξεκινάμε;\n\n4\n01:02:05,500 --> 01:02:10,001\nSPEAKER_00: Line,with\nnewline\n\n5\n01:02:11,000 --> 01:02:12,000\nno end no speaker\n",
+  "vtt:diar": "WEBVTT\n\n1\n00:00:00.000 --> 00:00:04.200\n<v SPEAKER_00>Hello everyone, welcome.\n\n2\n00:00:04.200 --> 00:00:09.750\n<v SPEAKER_01>Thanks, let's start with the \"budget\".\n\n3\n00:00:09.750 --> 00:00:12.000\n<v SPEAKER_01>Καλημέρα σε όλους, ξεκινάμε;\n\n4\n01:02:05.500 --> 01:02:10.001\n<v SPEAKER_00>Line,with\nnewline\n\n5\n01:02:11.000 --> 01:02:12.000\nno end no speaker\n",
+  "csv:diar": "﻿start,end,speaker,text\n00:00:00.000,00:00:04.200,SPEAKER_00,\"Hello everyone, welcome.\"\n00:00:04.200,00:00:09.750,SPEAKER_01,\"Thanks, let's start with the \"\"budget\"\".\"\n00:00:09.750,00:00:12.000,SPEAKER_01,\"Καλημέρα σε όλους, ξεκινάμε;\"\n01:02:05.500,01:02:10.001,SPEAKER_00,\"Line,with\nnewline\"\n01:02:11.000,,,no end no speaker\n",
+  "prompt:trimmed:diar": "You are a meeting notes assistant. Analyse the following transcript and produce a structured summary. Respond in Greek.\n\nProduce a TRIMMED summary — terse and skimmable:\n- \"summary\":    2-3 sentence executive summary, no fluff.\n- \"key_points\": 3-5 entries; each a one-line bullet (max ~15 words).\n- \"issues\":     only the most important 2-5 issues, one short clause each, each tagged resolved or unresolved.\n- \"decisions\":  3-5 entries; each one concise sentence.\n- \"next_steps\": 3-5 entries; imperative-mood one-liners.\n\nTHIS TRANSCRIPT IS SPEAKER-DIARIZED. 2 distinct speakers were detected: SPEAKER_00, SPEAKER_01.\nEach line is prefixed with the speaker label (e.g. \"SPEAKER_00: ...\"). Treat the labels as anonymous-but-consistent identifiers for each participant.\n\nAdditional requirements when speakers are present:\n- \"speakers\":   one entry per distinct speaker summarising what THEY contributed (positions taken, points raised, decisions they drove). Keep the speaker label exactly as given.\n- On each \"decisions\" entry and each \"next_steps\" entry, include a \"speaker\" field naming the speaker label who made the decision / owns the action, or \"\" if it cannot be attributed to a single speaker.\n- Do NOT invent real names — use the SPEAKER_NN labels as given.\n\n\nNO REPETITION: every sentence and every list entry must say something new. Never repeat a sentence, never list the same point, decision or action item twice (not even for different speakers), and never give two speakers the same contribution: each \"speakers\" entry must describe only what THAT speaker said, in different words from the others. A speaker who said very little gets one short, specific phrase. Do not copy the schema's placeholder text.\n\nReturn ONLY valid JSON (no markdown fences, no preamble, no commentary) matching this exact schema:\n{\n  \"title\":      \"Short descriptive title\",\n  \"summary\":    \"executive summary as described above\",\n  \"speakers\":   [{\"speaker\": \"SPEAKER_00\", \"contribution\": \"1-2 sentence summary of what this speaker contributed\"}],\n  \"key_points\": [{\"text\": \"point 1\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"issues\":     [{\"text\": \"issue description\", \"status\": \"resolved\" | \"unresolved\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"decisions\":  [{\"text\": \"decision 1\", \"speaker\": \"SPEAKER_00 or empty\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"next_steps\": [{\"text\": \"next step 1\", \"speaker\": \"SPEAKER_00 or empty\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}]\n}\n\nRULES for \"quote\" fields: copy a verbatim short phrase (4-8 words) that appears word-for-word in the transcript. If you cannot find a supporting phrase, set \"quote\" to \"\". Use [] for empty sections. Always return valid JSON only.\n\nTRANSCRIPT (language: Greek + English, speaker-diarized):\nSPEAKER_00: Hello everyone, welcome.\nSPEAKER_01: Thanks, let's start with the \"budget\". Καλημέρα σε όλους, ξεκινάμε;\nSPEAKER_00: Line,with\nnewline\nSPEAKER_??: no end no speaker",
+  "prompt:extensive:diar": "You are a meeting notes assistant. Analyse the following transcript and produce a structured summary. Respond in Greek.\n\nProduce an EXTENSIVE, DETAILED set of meeting notes. The reader did not attend and must be able to act on these notes without reading the transcript. Be thorough: never compress or generalise when the transcript gives specifics. Capture names, numbers, dates, amounts, systems, versions, reasons, trade-offs, objections and caveats.\n- \"summary\":    a multi-paragraph narrative of 3-6 paragraphs (separate paragraphs with a blank line, written as \\n\\n inside the JSON string; roughly 200-500 words in total): the purpose and context of the meeting, every main topic in the order it was discussed, the positions people took, the outcomes, and what remains open.\n- \"key_points\": cover EVERY substantive topic, in the order discussed: typically 12-30 entries for a meeting of 30+ minutes (fewer only if the transcript is genuinely short). Each entry is 2-4 full sentences: what was said, by whom when known, the reasoning, and the concrete details.\n- \"issues\":     every problem, risk, blocker, open question or disagreement raised. 2-3 sentences each: what it is, why it matters, and its current state. Mark each resolved or unresolved.\n- \"decisions\":  every decision or agreement, however small. 1-3 sentences each: what was decided, the rationale, who decided or owns it, and any conditions.\n- \"next_steps\": every action item, commitment or follow-up. Each states the task, the owner, the deadline, any dependency and the context. When the owner or the deadline was not stated, say so explicitly (in the output language) instead of guessing.\nDo not invent anything that is not in the transcript, and do not pad: every sentence must carry information from the transcript.\n\nTHIS TRANSCRIPT IS SPEAKER-DIARIZED. 2 distinct speakers were detected: SPEAKER_00, SPEAKER_01.\nEach line is prefixed with the speaker label (e.g. \"SPEAKER_00: ...\"). Treat the labels as anonymous-but-consistent identifiers for each participant.\n\nAdditional requirements when speakers are present:\n- \"speakers\":   one entry per distinct speaker summarising what THEY contributed (positions taken, points raised, decisions they drove). Keep the speaker label exactly as given.\n- On each \"decisions\" entry and each \"next_steps\" entry, include a \"speaker\" field naming the speaker label who made the decision / owns the action, or \"\" if it cannot be attributed to a single speaker.\n- Do NOT invent real names — use the SPEAKER_NN labels as given.\n\n\nNO REPETITION: every sentence and every list entry must say something new. Never repeat a sentence, never list the same point, decision or action item twice (not even for different speakers), and never give two speakers the same contribution: each \"speakers\" entry must describe only what THAT speaker said, in different words from the others. A speaker who said very little gets one short, specific phrase. Do not copy the schema's placeholder text.\n\nReturn ONLY valid JSON (no markdown fences, no preamble, no commentary) matching this exact schema:\n{\n  \"title\":      \"Short descriptive title\",\n  \"summary\":    \"executive summary as described above\",\n  \"speakers\":   [{\"speaker\": \"SPEAKER_00\", \"contribution\": \"1-2 sentence summary of what this speaker contributed\"}],\n  \"key_points\": [{\"text\": \"point 1\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"issues\":     [{\"text\": \"issue description\", \"status\": \"resolved\" | \"unresolved\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"decisions\":  [{\"text\": \"decision 1\", \"speaker\": \"SPEAKER_00 or empty\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"next_steps\": [{\"text\": \"next step 1\", \"speaker\": \"SPEAKER_00 or empty\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}]\n}\n\nRULES for \"quote\" fields: copy a verbatim short phrase (4-8 words) that appears word-for-word in the transcript. If you cannot find a supporting phrase, set \"quote\" to \"\". Use [] for empty sections. Always return valid JSON only.\n\nTRANSCRIPT (language: Greek + English, speaker-diarized):\nSPEAKER_00: Hello everyone, welcome.\nSPEAKER_01: Thanks, let's start with the \"budget\". Καλημέρα σε όλους, ξεκινάμε;\nSPEAKER_00: Line,with\nnewline\nSPEAKER_??: no end no speaker",
+  "plain:plain": "**SPEAKER_00:** one two",
+  "txt:plain": "[00:01] one\n[00:02] two\n",
+  "srt:plain": "1\n00:00:01,000 --> 00:00:02,000\none\n\n2\n00:00:02,000 --> 00:00:03,500\ntwo\n",
+  "vtt:plain": "WEBVTT\n\n1\n00:00:01.000 --> 00:00:02.000\none\n\n2\n00:00:02.000 --> 00:00:03.500\ntwo\n",
+  "csv:plain": "﻿start,end,speaker,text\n00:00:01.000,00:00:02.000,,one\n00:00:02.000,00:00:03.500,,two\n",
+  "prompt:trimmed:plain": "You are a meeting notes assistant. Analyse the following transcript and produce a structured summary. Respond in Greek.\n\nProduce a TRIMMED summary — terse and skimmable:\n- \"summary\":    2-3 sentence executive summary, no fluff.\n- \"key_points\": 3-5 entries; each a one-line bullet (max ~15 words).\n- \"issues\":     only the most important 2-5 issues, one short clause each, each tagged resolved or unresolved.\n- \"decisions\":  3-5 entries; each one concise sentence.\n- \"next_steps\": 3-5 entries; imperative-mood one-liners.\n\nNO REPETITION: every sentence and every list entry must say something new. Never repeat a sentence, never list the same point, decision or action item twice (not even for different speakers), and never give two speakers the same contribution: each \"speakers\" entry must describe only what THAT speaker said, in different words from the others. A speaker who said very little gets one short, specific phrase. Do not copy the schema's placeholder text.\n\nReturn ONLY valid JSON (no markdown fences, no preamble, no commentary) matching this exact schema:\n{\n  \"title\":      \"Short descriptive title\",\n  \"summary\":    \"executive summary as described above\",\n  \"key_points\": [{\"text\": \"point 1\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"issues\":     [{\"text\": \"issue description\", \"status\": \"resolved\" | \"unresolved\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"decisions\":  [{\"text\": \"decision 1\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"next_steps\": [{\"text\": \"next step 1\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}]\n}\n\nRULES for \"quote\" fields: copy a verbatim short phrase (4-8 words) that appears word-for-word in the transcript. If you cannot find a supporting phrase, set \"quote\" to \"\". Use [] for empty sections. Always return valid JSON only.\n\nTRANSCRIPT (language: Greek + English):\nHello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.",
+  "prompt:extensive:plain": "You are a meeting notes assistant. Analyse the following transcript and produce a structured summary. Respond in Greek.\n\nProduce an EXTENSIVE, DETAILED set of meeting notes. The reader did not attend and must be able to act on these notes without reading the transcript. Be thorough: never compress or generalise when the transcript gives specifics. Capture names, numbers, dates, amounts, systems, versions, reasons, trade-offs, objections and caveats.\n- \"summary\":    a multi-paragraph narrative of 3-6 paragraphs (separate paragraphs with a blank line, written as \\n\\n inside the JSON string; roughly 200-500 words in total): the purpose and context of the meeting, every main topic in the order it was discussed, the positions people took, the outcomes, and what remains open.\n- \"key_points\": cover EVERY substantive topic, in the order discussed: typically 12-30 entries for a meeting of 30+ minutes (fewer only if the transcript is genuinely short). Each entry is 2-4 full sentences: what was said, by whom when known, the reasoning, and the concrete details.\n- \"issues\":     every problem, risk, blocker, open question or disagreement raised. 2-3 sentences each: what it is, why it matters, and its current state. Mark each resolved or unresolved.\n- \"decisions\":  every decision or agreement, however small. 1-3 sentences each: what was decided, the rationale, who decided or owns it, and any conditions.\n- \"next_steps\": every action item, commitment or follow-up. Each states the task, the owner, the deadline, any dependency and the context. When the owner or the deadline was not stated, say so explicitly (in the output language) instead of guessing.\nDo not invent anything that is not in the transcript, and do not pad: every sentence must carry information from the transcript.\n\nNO REPETITION: every sentence and every list entry must say something new. Never repeat a sentence, never list the same point, decision or action item twice (not even for different speakers), and never give two speakers the same contribution: each \"speakers\" entry must describe only what THAT speaker said, in different words from the others. A speaker who said very little gets one short, specific phrase. Do not copy the schema's placeholder text.\n\nReturn ONLY valid JSON (no markdown fences, no preamble, no commentary) matching this exact schema:\n{\n  \"title\":      \"Short descriptive title\",\n  \"summary\":    \"executive summary as described above\",\n  \"key_points\": [{\"text\": \"point 1\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"issues\":     [{\"text\": \"issue description\", \"status\": \"resolved\" | \"unresolved\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"decisions\":  [{\"text\": \"decision 1\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"next_steps\": [{\"text\": \"next step 1\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}]\n}\n\nRULES for \"quote\" fields: copy a verbatim short phrase (4-8 words) that appears word-for-word in the transcript. If you cannot find a supporting phrase, set \"quote\" to \"\". Use [] for empty sections. Always return valid JSON only.\n\nTRANSCRIPT (language: Greek + English):\nHello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.",
+  "plain:none": "Hello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.",
+  "txt:none": "Hello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.\n",
+  "srt:none": "1\n00:00:00,000 --> 99:59:59,000\nHello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.\n",
+  "vtt:none": "WEBVTT\n\n00:00:00.000 --> 99:59:59.000\nHello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.\n",
+  "csv:none": "﻿start,end,speaker,text\n,,,\"Hello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.\"\n",
+  "prompt:trimmed:none": "You are a meeting notes assistant. Analyse the following transcript and produce a structured summary. Respond in Greek.\n\nProduce a TRIMMED summary — terse and skimmable:\n- \"summary\":    2-3 sentence executive summary, no fluff.\n- \"key_points\": 3-5 entries; each a one-line bullet (max ~15 words).\n- \"issues\":     only the most important 2-5 issues, one short clause each, each tagged resolved or unresolved.\n- \"decisions\":  3-5 entries; each one concise sentence.\n- \"next_steps\": 3-5 entries; imperative-mood one-liners.\n\nNO REPETITION: every sentence and every list entry must say something new. Never repeat a sentence, never list the same point, decision or action item twice (not even for different speakers), and never give two speakers the same contribution: each \"speakers\" entry must describe only what THAT speaker said, in different words from the others. A speaker who said very little gets one short, specific phrase. Do not copy the schema's placeholder text.\n\nReturn ONLY valid JSON (no markdown fences, no preamble, no commentary) matching this exact schema:\n{\n  \"title\":      \"Short descriptive title\",\n  \"summary\":    \"executive summary as described above\",\n  \"key_points\": [{\"text\": \"point 1\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"issues\":     [{\"text\": \"issue description\", \"status\": \"resolved\" | \"unresolved\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"decisions\":  [{\"text\": \"decision 1\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"next_steps\": [{\"text\": \"next step 1\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}]\n}\n\nRULES for \"quote\" fields: copy a verbatim short phrase (4-8 words) that appears word-for-word in the transcript. If you cannot find a supporting phrase, set \"quote\" to \"\". Use [] for empty sections. Always return valid JSON only.\n\nTRANSCRIPT (language: Greek + English):\nHello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.",
+  "prompt:extensive:none": "You are a meeting notes assistant. Analyse the following transcript and produce a structured summary. Respond in Greek.\n\nProduce an EXTENSIVE, DETAILED set of meeting notes. The reader did not attend and must be able to act on these notes without reading the transcript. Be thorough: never compress or generalise when the transcript gives specifics. Capture names, numbers, dates, amounts, systems, versions, reasons, trade-offs, objections and caveats.\n- \"summary\":    a multi-paragraph narrative of 3-6 paragraphs (separate paragraphs with a blank line, written as \\n\\n inside the JSON string; roughly 200-500 words in total): the purpose and context of the meeting, every main topic in the order it was discussed, the positions people took, the outcomes, and what remains open.\n- \"key_points\": cover EVERY substantive topic, in the order discussed: typically 12-30 entries for a meeting of 30+ minutes (fewer only if the transcript is genuinely short). Each entry is 2-4 full sentences: what was said, by whom when known, the reasoning, and the concrete details.\n- \"issues\":     every problem, risk, blocker, open question or disagreement raised. 2-3 sentences each: what it is, why it matters, and its current state. Mark each resolved or unresolved.\n- \"decisions\":  every decision or agreement, however small. 1-3 sentences each: what was decided, the rationale, who decided or owns it, and any conditions.\n- \"next_steps\": every action item, commitment or follow-up. Each states the task, the owner, the deadline, any dependency and the context. When the owner or the deadline was not stated, say so explicitly (in the output language) instead of guessing.\nDo not invent anything that is not in the transcript, and do not pad: every sentence must carry information from the transcript.\n\nNO REPETITION: every sentence and every list entry must say something new. Never repeat a sentence, never list the same point, decision or action item twice (not even for different speakers), and never give two speakers the same contribution: each \"speakers\" entry must describe only what THAT speaker said, in different words from the others. A speaker who said very little gets one short, specific phrase. Do not copy the schema's placeholder text.\n\nReturn ONLY valid JSON (no markdown fences, no preamble, no commentary) matching this exact schema:\n{\n  \"title\":      \"Short descriptive title\",\n  \"summary\":    \"executive summary as described above\",\n  \"key_points\": [{\"text\": \"point 1\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"issues\":     [{\"text\": \"issue description\", \"status\": \"resolved\" | \"unresolved\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"decisions\":  [{\"text\": \"decision 1\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"next_steps\": [{\"text\": \"next step 1\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}]\n}\n\nRULES for \"quote\" fields: copy a verbatim short phrase (4-8 words) that appears word-for-word in the transcript. If you cannot find a supporting phrase, set \"quote\" to \"\". Use [] for empty sections. Always return valid JSON only.\n\nTRANSCRIPT (language: Greek + English):\nHello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.",
+  "plain:empty": "Hello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.",
+  "txt:empty": "Hello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.\n",
+  "srt:empty": "1\n00:00:00,000 --> 99:59:59,000\nHello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.\n",
+  "vtt:empty": "WEBVTT\n\n00:00:00.000 --> 99:59:59.000\nHello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.\n",
+  "csv:empty": "﻿start,end,speaker,text\n,,,\"Hello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.\"\n",
+  "prompt:trimmed:empty": "You are a meeting notes assistant. Analyse the following transcript and produce a structured summary. Respond in Greek.\n\nProduce a TRIMMED summary — terse and skimmable:\n- \"summary\":    2-3 sentence executive summary, no fluff.\n- \"key_points\": 3-5 entries; each a one-line bullet (max ~15 words).\n- \"issues\":     only the most important 2-5 issues, one short clause each, each tagged resolved or unresolved.\n- \"decisions\":  3-5 entries; each one concise sentence.\n- \"next_steps\": 3-5 entries; imperative-mood one-liners.\n\nNO REPETITION: every sentence and every list entry must say something new. Never repeat a sentence, never list the same point, decision or action item twice (not even for different speakers), and never give two speakers the same contribution: each \"speakers\" entry must describe only what THAT speaker said, in different words from the others. A speaker who said very little gets one short, specific phrase. Do not copy the schema's placeholder text.\n\nReturn ONLY valid JSON (no markdown fences, no preamble, no commentary) matching this exact schema:\n{\n  \"title\":      \"Short descriptive title\",\n  \"summary\":    \"executive summary as described above\",\n  \"key_points\": [{\"text\": \"point 1\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"issues\":     [{\"text\": \"issue description\", \"status\": \"resolved\" | \"unresolved\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"decisions\":  [{\"text\": \"decision 1\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"next_steps\": [{\"text\": \"next step 1\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}]\n}\n\nRULES for \"quote\" fields: copy a verbatim short phrase (4-8 words) that appears word-for-word in the transcript. If you cannot find a supporting phrase, set \"quote\" to \"\". Use [] for empty sections. Always return valid JSON only.\n\nTRANSCRIPT (language: Greek + English):\nHello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.",
+  "prompt:extensive:empty": "You are a meeting notes assistant. Analyse the following transcript and produce a structured summary. Respond in Greek.\n\nProduce an EXTENSIVE, DETAILED set of meeting notes. The reader did not attend and must be able to act on these notes without reading the transcript. Be thorough: never compress or generalise when the transcript gives specifics. Capture names, numbers, dates, amounts, systems, versions, reasons, trade-offs, objections and caveats.\n- \"summary\":    a multi-paragraph narrative of 3-6 paragraphs (separate paragraphs with a blank line, written as \\n\\n inside the JSON string; roughly 200-500 words in total): the purpose and context of the meeting, every main topic in the order it was discussed, the positions people took, the outcomes, and what remains open.\n- \"key_points\": cover EVERY substantive topic, in the order discussed: typically 12-30 entries for a meeting of 30+ minutes (fewer only if the transcript is genuinely short). Each entry is 2-4 full sentences: what was said, by whom when known, the reasoning, and the concrete details.\n- \"issues\":     every problem, risk, blocker, open question or disagreement raised. 2-3 sentences each: what it is, why it matters, and its current state. Mark each resolved or unresolved.\n- \"decisions\":  every decision or agreement, however small. 1-3 sentences each: what was decided, the rationale, who decided or owns it, and any conditions.\n- \"next_steps\": every action item, commitment or follow-up. Each states the task, the owner, the deadline, any dependency and the context. When the owner or the deadline was not stated, say so explicitly (in the output language) instead of guessing.\nDo not invent anything that is not in the transcript, and do not pad: every sentence must carry information from the transcript.\n\nNO REPETITION: every sentence and every list entry must say something new. Never repeat a sentence, never list the same point, decision or action item twice (not even for different speakers), and never give two speakers the same contribution: each \"speakers\" entry must describe only what THAT speaker said, in different words from the others. A speaker who said very little gets one short, specific phrase. Do not copy the schema's placeholder text.\n\nReturn ONLY valid JSON (no markdown fences, no preamble, no commentary) matching this exact schema:\n{\n  \"title\":      \"Short descriptive title\",\n  \"summary\":    \"executive summary as described above\",\n  \"key_points\": [{\"text\": \"point 1\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"issues\":     [{\"text\": \"issue description\", \"status\": \"resolved\" | \"unresolved\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"decisions\":  [{\"text\": \"decision 1\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}],\n  \"next_steps\": [{\"text\": \"next step 1\", \"quote\": \"verbatim 4-8 word phrase from transcript\"}]\n}\n\nRULES for \"quote\" fields: copy a verbatim short phrase (4-8 words) that appears word-for-word in the transcript. If you cannot find a supporting phrase, set \"quote\" to \"\". Use [] for empty sections. Always return valid JSON only.\n\nTRANSCRIPT (language: Greek + English):\nHello everyone, welcome. Thanks, let's start with the budget. Καλημέρα σε όλους.",
+  "md-empty-summary": "# Recording Notes\n\n> Duration: 00:00 · Mar 14, 2025, 10:30 AM\n\n---\n\n## Full Transcript\n\n\n",
+  "filename:Σύσκεψη Q3 planning:2025-03-14T10:30:00.000Z": "2025-03-14-q3-planning.md",
+  "filename::2025-03-14T10:30:00.000Z": "2025-03-14-notes.md",
+  "filename:null:2024-12-31T12:00:00Z": "2024-12-31-notes.md",
+  "filename:A very long title A very long title A very long title A very long title A very long title A very long title A very long title A very long title A very long title A very long title :2024-01-05T12:00:00Z": "2024-01-05-a-very-long-title-a-very-long-title-a-very-long-ti.md",
+  "hmsms": [
+    [
+      "00:00:00.000",
+      "00:00:00,000"
+    ],
+    [
+      "00:00:00.500",
+      "00:00:00,500"
+    ],
+    [
+      "00:01:01.001",
+      "00:01:01,001"
+    ],
+    [
+      "01:02:05.500",
+      "01:02:05,500"
+    ],
+    [
+      "00:00:00.000",
+      "00:00:00,000"
+    ],
+    [
+      "00:00:00.000",
+      "00:00:00,000"
+    ]
+  ],
+  "fmtTime": [
+    "00:00",
+    "00:05",
+    "00:59",
+    "01:01",
+    "62:05",
+    "120:00"
+  ],
+  "fmtDate": "Mar 14, 2025",
+  "fmtDateIso": [
+    "2025-03-14",
+    ""
+  ],
+  "fmtDateTime": "Mar 14, 2025, 10:30 AM",
+  "items": [
+    [
+      "",
+      null,
+      null
+    ],
+    [
+      "str",
+      null,
+      null
+    ],
+    [
+      "t",
+      "q",
+      "resolved"
+    ],
+    [
+      "",
+      null,
+      null
+    ]
+  ],
+  "highlight": [
+    [],
+    [
+      {
+        "text": "abc",
+        "id": null,
+        "color": null
+      }
+    ],
+    [
+      {
+        "text": "We decided: ",
+        "id": null,
+        "color": null
+      },
+      {
+        "text": "Ship in May",
+        "id": "a",
+        "color": "#1"
+      },
+      {
+        "text": ". Then ",
+        "id": null,
+        "color": null
+      },
+      {
+        "text": "Use Postgres",
+        "id": "b",
+        "color": "#2"
+      },
+      {
+        "text": " now.",
+        "id": null,
+        "color": null
+      }
+    ]
+  ],
+  "speakerLabel": [
+    "SPEAKER_00",
+    "SPEAKER_00",
+    "SPEAKER_12",
+    "Ray",
+    "SPEAKER_03"
+  ],
+  "speakerColor": [
+    "#60a5fa",
+    "#4ade80",
+    "#fbbf24",
+    "#e85d26"
+  ],
+  "cost": [
+    {
+      "aiCost": 0.0105,
+      "whisperCost": 0.06,
+      "total": 0.0705,
+      "inputTokens": 1000,
+      "outputTokens": 500,
+      "audioMin": 10
+    },
+    {
+      "aiCost": 0.00036,
+      "whisperCost": 0,
+      "total": 0.00036,
+      "inputTokens": 2000,
+      "outputTokens": 100,
+      "audioMin": 0.5
+    },
+    {
+      "aiCost": 0,
+      "whisperCost": 0.006,
+      "total": 0.006,
+      "inputTokens": 9999,
+      "outputTokens": 9999,
+      "audioMin": 1
+    },
+    {
+      "aiCost": 0,
+      "whisperCost": 0,
+      "total": 0,
+      "audioMin": 0
+    },
+    {
+      "aiCost": 0.000015,
+      "whisperCost": 0,
+      "total": 0.000015,
+      "inputTokens": 10,
+      "outputTokens": 10,
+      "audioMin": 0
+    }
+  ],
+  "fmtCost": [
+    "$0.00",
+    "$0.000m",
+    "$0.500m",
+    "$0.0050",
+    "$0.500",
+    "$12.346"
+  ]
+}

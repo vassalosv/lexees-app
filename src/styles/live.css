@@ -1,0 +1,62 @@
+/* Live transcript, background jobs, New-recording call-to-action (0.9.7). */
+
+/* ---------- Live transcript ---------- */
+.live-card { text-align: left; }
+.live-status { display: inline-flex; align-items: center; gap: 6px; font-size: var(--fs-xs); color: var(--text-dim); }
+.live-status.is-unavailable { color: var(--warning); }
+.live-list { max-height: 46vh; min-height: 120px; overflow-y: auto; padding-right: 4px; }
+.live-row { display: grid; grid-template-columns: 160px 1fr auto; gap: 14px; align-items: start; padding: 10px 4px; border-bottom: 1px solid color-mix(in srgb, var(--border) 60%, transparent); }
+.live-row.is-partial .live-text { color: var(--text-muted); }
+.live-who { position: relative; }
+.live-speaker { display: flex; align-items: center; gap: 10px; border: none; background: transparent; color: var(--text); font: inherit; cursor: pointer; padding: 2px 4px; border-radius: var(--radius-md); max-width: 100%; }
+.live-speaker:hover { background: var(--surface-alt); }
+.live-avatar { flex-shrink: 0; width: 32px; height: 32px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-weight: var(--fw-bold); font-size: 13px; color: #1a1a1a; background: var(--spk, var(--accent)); }
+.live-avatar.is-empty { background: transparent; border: 1.5px dashed var(--border-strong); color: var(--text-dim); }
+.live-avatar.is-shot { background: var(--surface-raised); color: var(--text-muted); }
+.live-name { font-weight: var(--fw-semibold); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.live-text { font-size: 15px; line-height: 1.5; overflow-wrap: anywhere; }
+.live-time { color: var(--text-dim); font-size: var(--fs-xs); font-variant-numeric: tabular-nums; padding-top: 4px; }
+.live-shot { padding: 10px 4px; border-bottom: 1px solid color-mix(in srgb, var(--border) 60%, transparent); }
+.live-shot-head { display: grid; grid-template-columns: 32px 1fr auto auto; gap: 10px; align-items: center; margin-bottom: 8px; }
+.live-shot-body { margin-left: 42px; display: flex; flex-direction: column; gap: 6px; align-items: flex-start; }
+.live-shot-img { max-width: min(380px, 100%); border-radius: var(--radius-md); border: 1px solid var(--border); }
+.input-sm { padding: 5px 9px; font-size: var(--fs-sm); width: min(380px, 100%); }
+.spk-pop { position: absolute; z-index: 30; top: 100%; left: 0; width: 300px; margin-top: 4px; padding: 12px; background: var(--surface-raised); border: 1px solid var(--border-strong); border-radius: 10px; box-shadow: var(--shadow-md); }
+.spk-pop-title { font-weight: var(--fw-semibold); margin-bottom: 8px; }
+.spk-pop-sub { font-size: var(--fs-xs); color: var(--text-dim); margin: 12px 0 6px; }
+.spk-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.chip { border: 1px solid var(--border-strong); background: var(--surface-alt); color: var(--text); border-radius: 999px; padding: 3px 11px; font: inherit; font-size: var(--fs-sm); cursor: pointer; }
+.chip:hover { border-color: var(--accent); color: var(--accent); }
+.danger-text { color: var(--danger); }
+@media (max-width: 720px) { .live-row { grid-template-columns: 1fr; gap: 4px; } }
+
+/* ---------- Saved transcript: screenshots inline + gallery ---------- */
+.tx-shot { margin: 8px 0 12px 62px; }
+.tx-shot img { max-width: min(420px, 100%); border-radius: var(--radius-md); border: 1px solid var(--border); display: block; cursor: zoom-in; }
+.tx-shot-cap { font-size: var(--fs-sm); color: var(--text-muted); margin-top: 4px; }
+.shot-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+.shot-card { border: 1px solid var(--border); border-radius: 10px; background: var(--surface); overflow: hidden; display: flex; flex-direction: column; }
+.shot-card img { width: 100%; display: block; cursor: zoom-in; background: var(--surface-alt); }
+.shot-card-body { padding: 10px 12px; display: flex; flex-direction: column; gap: 6px; }
+.shot-zoom { position: fixed; inset: 0; z-index: 100; display: flex; align-items: center; justify-content: center; background: var(--overlay); padding: 24px; cursor: zoom-out; }
+.shot-zoom img { max-width: 100%; max-height: 100%; border-radius: 8px; box-shadow: var(--shadow-lg); }
+
+/* ---------- Background jobs ---------- */
+.jobs-bar { display: flex; flex-direction: column; gap: 8px; margin-bottom: 16px; }
+.job-row { display: flex; align-items: center; gap: 12px; padding: 10px 14px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); }
+.job-row.is-done { border-color: color-mix(in srgb, var(--success) 45%, transparent); }
+.job-row.is-error { border-color: color-mix(in srgb, var(--danger) 50%, transparent); }
+.job-main { flex: 1; min-width: 0; }
+.job-title { font-weight: var(--fw-semibold); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.job-sub { font-size: var(--fs-xs); color: var(--text-dim); }
+.spinner-sm { width: 18px; height: 18px; border-width: 2px; flex-shrink: 0; margin: 0; }
+.job-progress { height: 4px; margin-top: 6px; }
+
+/* ---------- New recording call-to-action ---------- */
+.new-rec-bar { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 12px 16px; margin-bottom: 16px; background: color-mix(in srgb, var(--accent) 12%, var(--surface)); border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); border-radius: 10px; backdrop-filter: blur(6px); }
+.new-rec-bar .hint { color: var(--text-muted); font-size: var(--fs-sm); }
+.btn-new { display: inline-flex; align-items: center; gap: 8px; padding: 11px 24px; font-size: 15px; font-weight: var(--fw-semibold); border-radius: 10px; background: var(--accent-solid); color: var(--text-on-accent); border: 1px solid transparent; cursor: pointer; transition: box-shadow var(--dur-normal) var(--ease), transform var(--dur-fast) var(--ease), background var(--dur-fast) var(--ease); }
+.btn-new:hover { background: color-mix(in srgb, var(--accent-solid) 88%, #fff); box-shadow: 0 0 0 5px var(--accent-glow); }
+.btn-new:active { transform: translateY(1px); }
+.btn-new:focus-visible { outline: 3px solid var(--accent-2); outline-offset: 2px; }
+.btn-new.is-compact { padding: 7px 14px; font-size: var(--fs-md); }
