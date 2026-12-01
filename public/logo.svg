@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 280" fill="none">
+  <!-- Lexees.ai logo: stacked equalizer-style tiles. The magenta cap on the
+       left column is the brand mark; the blue gradient at the bottom hints at
+       sound levels / progress. -->
+  <!-- Left column -->
+  <rect x="0"   y="0"   width="60" height="60" rx="12" fill="#a83d8f"/>
+  <rect x="0"   y="73"  width="60" height="60" rx="12" fill="#4f8ed1"/>
+  <rect x="0"   y="146" width="60" height="60" rx="12" fill="#4f8ed1"/>
+  <!-- Bottom row -->
+  <rect x="0"   y="219" width="60" height="60" rx="12" fill="#4f8ed1"/>
+  <rect x="80"  y="219" width="60" height="60" rx="12" fill="#a8c9e8"/>
+  <rect x="160" y="219" width="60" height="60" rx="12" fill="#dde9f4"/>
+</svg>

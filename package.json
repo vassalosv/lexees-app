@@ -1,0 +1,150 @@
+{
+  "name": "lexees-ai",
+  "private": true,
+  "version": "0.9.7",
+  "description": "Lexees.ai — meeting recorder & summarizer powered by Claude AI",
+  "author": {
+    "name": "Iridalabs",
+    "email": "vassalos@iridalabs.gr"
+  },
+  "type": "module",
+  "main": "electron/main.mjs",
+  "scripts": {
+    "dev": "concurrently -k -n api,vite -c yellow,green \"cross-env LEXEES_DEV=1 node server.js\" \"vite\"",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test \"tests/*.test.mjs\"",
+    "serve": "node server.js",
+    "start": "node server.js",
+    "electron:dev": "concurrently -k -n api,vite,electron -c yellow,green,cyan \"cross-env LEXEES_DEV=1 node server.js\" \"vite\" \"wait-on tcp:5173 tcp:3000 && cross-env VITE_DEV_SERVER_URL=http://localhost:5173 electron .\"",
+    "electron:build": "vite build",
+    "electron:dist:win": "npm run electron:build && npm run ensure:whisper-stub && electron-builder --win --x64",
+    "electron:dist:win-portable": "npm run electron:build && npm run ensure:whisper-stub && electron-builder --win portable --x64",
+    "electron:dist:mac": "npm run electron:build && electron-builder --mac",
+    "electron:dist:linux": "npm run electron:build && electron-builder --linux",
+    "build:whisper": "scripts\\build-whisper-bundle.cmd",
+    "build:whisper:keep": "scripts\\build-whisper-bundle.cmd --keep",
+    "build:whisper:cpu": "scripts\\build-whisper-bundle.cmd --no-gpu",
+    "build:whisper:no-diar": "scripts\\build-whisper-bundle.cmd --no-diarization",
+    "build:whisper:cpu-no-diar": "scripts\\build-whisper-bundle.cmd --no-gpu --no-diarization",
+    "build:whisper:keep:no-diar": "scripts\\build-whisper-bundle.cmd --keep --no-diarization",
+    "dist:win:full": "npm run build:whisper && npm run electron:build && npm run ensure:whisper-stub && electron-builder --win nsis-web --x64",
+    "dist:win:full:repack": "npm run electron:build && npm run ensure:whisper-stub && electron-builder --win nsis-web --x64",
+    "ensure:whisper-stub": "node scripts/ensure-whisper-stub.js",
+    "fix:bundle": "node scripts/ensure-whisper-stub.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "electron-updater": "^6.3.9",
+    "express": "^4.21.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.0",
+    "cross-env": "^7.0.3",
+    "electron": "^41.3.0",
+    "electron-builder": "^26.8.1",
+    "vite": "^6.0.0",
+    "wait-on": "^8.0.1"
+  },
+  "build": {
+    "appId": "gr.iridalabs.lexees",
+    "productName": "Lexees.ai",
+    "copyright": "© 2026 Iridalabs",
+    "directories": {
+      "buildResources": "build",
+      "output": "release"
+    },
+    "asar": true,
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "server.js",
+      "settings.js",
+      "assemblyai.js",
+      "package.json",
+      "!**/*.map",
+      "!**/*.ts",
+      "!whisper_server.py",
+      "!Lexees.bat",
+      "!Lexees.vbs",
+      "!CHANGELOG.md",
+      "!README.md",
+      "!WINDOWS_BUILD.md",
+      "!dist-*/**",
+      "!whisper-bundle/**",
+      "!scripts/**",
+      "!**/{.DS_Store,.git,.gitignore,.editorconfig}"
+    ],
+    "extraResources": [
+      {
+        "from": "whisper-bundle",
+        "to": "whisper-bundle",
+        "filter": ["**/*"]
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "artifactName": "Lexees-Setup-${version}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Lexees.ai",
+      "deleteAppDataOnUninstall": false,
+      "artifactName": "Lexees-Setup-${version}.${ext}",
+      "include": "build/installer.nsh"
+    },
+    "nsisWeb": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Lexees.ai",
+      "deleteAppDataOnUninstall": false,
+      "artifactName": "Lexees-Web-Setup-${version}.${ext}",
+      "include": "build/installer.nsh",
+      "warningsAsErrors": false
+    },
+    "mac": {
+      "target": [
+        "dmg"
+      ],
+      "icon": "build/icon.icns",
+      "category": "public.app-category.productivity"
+    },
+    "linux": {
+      "target": [
+        "AppImage"
+      ],
+      "icon": "build/icon.png",
+      "category": "Office"
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "vassalosv",
+        "repo": "lexees-app",
+        "releaseType": "release"
+      }
+    ]
+  }
+}

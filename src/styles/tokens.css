@@ -1,0 +1,145 @@
+/* Lexees.ai design tokens.
+   Theme is selected by [data-theme] on <html> (set by hooks/useTheme.js and
+   the inline bootstrap script in index.html). Dark is the default.
+   Brand accent is blue (#4f8ed1); the old magenta (#b83c95) is retired.
+   Contrast targets (WCAG AA): --text / --text-muted / --text-dim >= 4.5:1 on
+   --bg and --surface; --accent >= 4.5:1 as text on --surface; white text on
+   --accent-solid >= 4.5:1. */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --bg: #0a0a0c;
+  --surface: #161618;
+  --surface-alt: #1d1d20;
+  --surface-raised: #222226;
+  --border: #2a2a2e;
+  --border-strong: #3a3a40;
+  --overlay: rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 8px 32px rgba(0, 0, 0, 0.55);
+
+  /* Text */
+  --text: #e8e4df;        /* 15.6:1 on surface */
+  --text-muted: #a1a1aa;  /*  7.3:1 on surface */
+  --text-dim: #808089;    /*  4.6:1 on surface */
+  --text-on-accent: #ffffff;
+
+  /* Brand */
+  --accent: #4f8ed1;        /* 5.3:1 on surface */
+  --accent-2: #6ea8e0;      /* secondary blue, text-safe */
+  --accent-solid: #2f6fb5;  /* filled buttons; white text 5.2:1 */
+  --accent-glow: rgba(79, 142, 209, 0.14);
+  --accent-2-glow: rgba(110, 168, 224, 0.14);
+
+  /* Status */
+  --success: #4ade80;
+  --warning: #fbbf24;
+  --danger: #f87171;
+  --danger-solid: #dc2626;
+  --info: #4f8ed1;
+  --danger-bg: #3b1a1a;
+  --danger-border: #6b2a2a;
+  --danger-text: #fca5a5;
+  --warning-bg: #3a2e14;
+  --warning-border: #6b5423;
+  --warning-text: #fbbf24;
+
+  /* Track (toggle off state, waveform idle) */
+  --track: #3a3a3a;
+  --scrollbar-track: #161616;
+  --scrollbar-thumb: #333333;
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg: #f5f6f8;
+  --surface: #ffffff;
+  --surface-alt: #eef0f3;
+  --surface-raised: #ffffff;
+  --border: #d7dbe1;
+  --border-strong: #b9bfc8;
+  --overlay: rgba(15, 18, 24, 0.45);
+  --shadow-lg: 0 20px 60px rgba(15, 18, 24, 0.18);
+  --shadow-md: 0 8px 32px rgba(15, 18, 24, 0.14);
+
+  --text: #1a1c20;        /* 16:1 on surface */
+  --text-muted: #474c55;  /*  8.6:1 */
+  --text-dim: #5e6470;    /*  5.9:1 */
+  --text-on-accent: #ffffff;
+
+  --accent: #2a66a8;        /* 5.9:1 on surface */
+  --accent-2: #24598f;
+  --accent-solid: #2a66a8;
+  --accent-glow: rgba(42, 102, 168, 0.10);
+  --accent-2-glow: rgba(36, 89, 143, 0.10);
+
+  --success: #15803d;
+  --warning: #a16207;
+  --danger: #b91c1c;
+  --danger-solid: #dc2626;
+  --info: #2a66a8;
+  --danger-bg: #fdecec;
+  --danger-border: #f3b4b4;
+  --danger-text: #9b1c1c;
+  --warning-bg: #fdf5e1;
+  --warning-border: #ecd08e;
+  --warning-text: #854d0e;
+
+  --track: #c4c9d1;
+  --scrollbar-track: #eef0f3;
+  --scrollbar-thumb: #c4c9d1;
+}
+
+:root {
+  /* Typography. No web-font download (local-first, offline Electron). */
+  --font-display: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", Consolas, "Liberation Mono", monospace;
+  --fs-xs: 11px;
+  --fs-sm: 12px;
+  --fs-md: 13px;
+  --fs-lg: 14px;
+  --fs-xl: 17px;
+  --fs-2xl: 22px;
+  --fw-regular: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --lh-tight: 1.3;
+  --lh-normal: 1.6;
+
+  /* Spacing (4px grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Radius */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --dur-fast: 0.15s;
+  --dur-normal: 0.2s;
+  --ease: ease;
+
+  /* Focus ring */
+  --focus-ring: 0 0 0 2px var(--bg), 0 0 0 4px var(--accent);
+
+  /* Layers */
+  --z-header: 100;
+  --z-sidebar-backdrop: 190;
+  --z-sidebar: 200;
+  --z-modal-backdrop: 250;
+  --z-modal: 260;
+  --z-popover: 300;
+}
