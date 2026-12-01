@@ -471,8 +471,8 @@ The default feed is GitHub Releases for the repo named in the
 ```json
 "publish": [{
   "provider": "github",
-  "owner": "iridalabs",
-  "repo": "lexees-ai",
+  "owner": "vassalosv",
+  "repo": "lexees-app",
   "releaseType": "release"
 }]
 ```

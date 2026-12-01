@@ -141,8 +141,8 @@
     "publish": [
       {
         "provider": "github",
-        "owner": "iridalabs",
-        "repo": "lexees-ai",
+        "owner": "vassalosv",
+        "repo": "lexees-app",
         "releaseType": "release"
       }
     ]
