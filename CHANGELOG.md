@@ -4,6 +4,16 @@ All notable changes to Lexees.ai are documented here.
 
 ---
 
+## [0.9.8] — 2026-12-02
+
+### Fixed — live captions
+
+- **Speaker recognition now loads.** The voice model failed with `RecursionError: maximum recursion depth exceeded` (a SpeechBrain lazy-import clash with the model loader), so captions could never be matched to a speaker. The loader now works around it. The voice model is a one-time ~26 MB download and needs no Hugging Face token.
+- **No more "Live captions paused" on the first utterance.** With a large local summary model loaded, the first caption used to unload it, download and load `large-v3-turbo`, and outlast the 60-second proxy timeout. Live captions now use the large model only when it is already loaded or on disk, otherwise the bundled model, and never evict the summary model for a model that is not there. The proxy timeout is 5 minutes, and a one-second warm-up at the start of a recording loads the engines before anyone speaks.
+- The "needs a Hugging Face token" note is replaced by the real error.
+
+---
+
 ## [0.9.7] — 2026-12-01
 
 ### Added — live transcript with speaker recognition

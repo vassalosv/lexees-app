@@ -41,6 +41,7 @@ export function useLiveSession({ recorder, settings, lang }) {
   const finalizedRef = useRef(new Set());
   const downUntilRef = useRef(0);
   const uploadsRef = useRef(new Set());
+  const warmedRef = useRef(false);
 
   const updateRows = useCallback((fn) => { const next = fn(rowsRef.current); rowsRef.current = next; setRows(next); }, []);
   const updateShots = useCallback((fn) => { const next = fn(shotsRef.current); shotsRef.current = next; setShots(next); }, []);
@@ -82,7 +83,7 @@ export function useLiveSession({ recorder, settings, lang }) {
       if (prev && ev.startSec - prev.endSec < 1.5) speakerId = prev.speakerId;
     }
     if (res.embedder_error && !/shorter than/.test(res.embedder_error)) {
-      setNote("Speaker recognition is unavailable: the voice model could not be loaded (it needs a Hugging Face token in Settings, once). Captions still work and you can name speakers by hand.");
+      setNote(`Speaker recognition is unavailable: the voice model could not be loaded (${String(res.embedder_error).slice(0, 120)}). It downloads once and needs internet. Captions still work and you can name speakers by hand.`);
     }
     updateRows((rs) => rs.map((r) => (r.id === rowId
       ? { ...r, text, pending: false, partial: false, speakerId, embedding: res.embedding || null }
@@ -159,9 +160,22 @@ export function useLiveSession({ recorder, settings, lang }) {
     try { g.ctx.close(); } catch { /* already closed */ }
   }, []);
 
+  // The first request of a recording can be a cold start (the local engine
+  // unloads the summary model, loads Whisper and the voice model). Ask for one
+  // second of silence up front so that happens before anyone speaks.
+  const warmUp = useCallback(() => {
+    if (warmedRef.current || !enabledRef.current) return;
+    warmedRef.current = true;
+    setNote("Loading the live captions engine…");
+    liveTranscribe(encodeWav16(new Float32Array(LIVE_RATE)), { ...sendOptions(), embed: true })
+      .then(() => setNote((n) => (n.startsWith("Loading the live") ? "" : n)))
+      .catch((err) => { warmedRef.current = false; setNote(`Live captions engine did not start: ${err.message}`); });
+  }, []);
+
   const attach = useCallback(() => {
     const stream = recorder.liveStreamRef?.current;
     if (!stream || graphRef.current) return;
+    warmUp();
     try {
       const AC = window.AudioContext || window.webkitAudioContext;
       const ctx = new AC();
@@ -192,7 +206,7 @@ export function useLiveSession({ recorder, settings, lang }) {
       setStatus("unavailable");
       setNote(`Live captions could not start: ${e.message}`);
     }
-  }, [recorder.liveStreamRef, recorder.phaseRef, handleEvents]);
+  }, [recorder.liveStreamRef, recorder.phaseRef, handleEvents, warmUp]);
 
   useEffect(() => {
     if (recorder.phase === "recording") attach();
@@ -208,6 +222,7 @@ export function useLiveSession({ recorder, settings, lang }) {
     queueRef.current = [];
     finalizedRef.current = new Set();
     downUntilRef.current = 0;
+    warmedRef.current = false;
     trackerRef.current = new SpeakerTracker({ profiles: voicesRef.current });
     rowsRef.current = []; setRows([]);
     for (const s of shotsRef.current) if (s.url) URL.revokeObjectURL(s.url);

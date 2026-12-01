@@ -1470,6 +1470,25 @@ _LIVE_JUNK_RE = re.compile(
     r"ευχαριστούμε που παρακολουθήσατε|υπότιτλοι)", re.IGNORECASE)
 
 
+@contextmanager
+def _hide_lazy_modules():
+    """Loading a pyannote model makes pytorch-lightning call inspect.stack(),
+    which probes every module in sys.modules. SpeechBrain's lazy-import stubs
+    answer that probe by inspecting the stack again -> "RecursionError: maximum
+    recursion depth exceeded". Take the stubs out of sys.modules while the model
+    loads and put them back afterwards."""
+    held = {}
+    for name, mod in list(sys.modules.items()):
+        if type(mod).__name__ in ("LazyModule", "DeprecatedModuleRedirect") or hasattr(type(mod), "ensure_module"):
+            held[name] = sys.modules.pop(name, None)
+    try:
+        yield
+    finally:
+        for name, mod in held.items():
+            if mod is not None:
+                sys.modules.setdefault(name, mod)
+
+
 def _get_embedder(hf_token):
     """(embedder, None) or (None, error). A failed load is not retried for a
     minute so a missing token / offline machine does not stall every utterance."""
@@ -1483,8 +1502,9 @@ def _get_embedder(hf_token):
             import torch
             from pyannote.audio.pipelines.speaker_verification import PretrainedSpeakerEmbedding
             _allow_pyannote_checkpoint_globals()
-            _embedder = PretrainedSpeakerEmbedding(
-                EMBED_MODEL, device=torch.device("cpu"), use_auth_token=(hf_token or None))
+            with _hide_lazy_modules():
+                _embedder = PretrainedSpeakerEmbedding(
+                    EMBED_MODEL, device=torch.device("cpu"), use_auth_token=(hf_token or None))
             _embedder_error = None
             print(f"  [OK] voice embedding model ready ({EMBED_MODEL}, CPU)")
             return _embedder, None
@@ -1540,10 +1560,27 @@ def _live_decode(name, models_dir, audio, lang, prompt):
         return segs, info
 
 
+def _live_big_model_ready(models_dir):
+    """True when the big GPU model can be used without a download: already loaded,
+    or its weights are in the models folder. A live caption must never wait for a
+    1.5 GB download (or evict the summary model for a model that is not there)."""
+    model_id, _label, _local = _resolve_whisper_model(AUTO_GPU_MODEL)
+    if (model_id, DEVICE, _COMPUTE_ENV or "auto") in _whisper_cache:
+        return True
+    if not models_dir or "/" not in model_id:
+        return False
+    snaps = os.path.join(models_dir, "models--" + model_id.replace("/", "--"), "snapshots")
+    try:
+        return any(os.path.isfile(os.path.join(snaps, d, "model.bin")) for d in os.listdir(snaps))
+    except OSError:
+        return False
+
+
 def _live_run(name, models_dir, audio, lang, prompt):
     global _live_big_model_failed_at
     if name in ("", "auto") and DEVICE == "cuda" and AUTO_GPU_MODEL \
-            and time.monotonic() - _live_big_model_failed_at > 300:
+            and time.monotonic() - _live_big_model_failed_at > 300 \
+            and _live_big_model_ready(models_dir):
         try:
             return _live_decode(AUTO_GPU_MODEL, models_dir, audio, lang, prompt)
         except Exception as e:

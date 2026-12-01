@@ -1,7 +1,7 @@
 {
   "name": "lexees-ai",
   "private": true,
-  "version": "0.9.7",
+  "version": "0.9.8",
   "description": "Lexees.ai — meeting recorder & summarizer powered by Claude AI",
   "author": {
     "name": "Iridalabs",

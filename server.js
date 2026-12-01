@@ -1923,6 +1923,8 @@ app.post('/api/whisper', async (req, res) => {
 // in, text (+ optional speaker embedding) out, always served by the local
 // sidecar regardless of the engine chosen for the final transcript: the cloud
 // engines are batch-only, and a live preview must not cost API money.
+// The first request of a recording can be a cold start (the summary model is
+// unloaded, Whisper and the voice model are loaded), so the timeout is generous.
 // ──────────────────────────────────────────────
 app.post('/api/live/transcribe', express.raw({ type: () => true, limit: 9 * 1024 * 1024 }), async (req, res) => {
   if (!Buffer.isBuffer(req.body) || req.body.length < 64) {
@@ -1953,7 +1955,7 @@ app.post('/api/live/transcribe', express.raw({ type: () => true, limit: 9 * 1024
   if (s.hf_token) headers['X-Hf-Token'] = s.hf_token;
 
   const upstream = http.request(
-    { hostname: WHISPER_HOST, port: WHISPER_PORT, path: '/v1/live/transcribe', method: 'POST', headers, timeout: 60_000 },
+    { hostname: WHISPER_HOST, port: WHISPER_PORT, path: '/v1/live/transcribe', method: 'POST', headers, timeout: 300_000 },
     (upRes) => { res.status(upRes.statusCode || 200); res.type('application/json'); upRes.pipe(res); },
   );
   upstream.on('timeout', () => upstream.destroy(new Error('live transcription timed out')));
